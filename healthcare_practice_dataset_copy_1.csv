@@ -1,0 +1,143 @@
+Patient_ID,Patient_Name,Age,Gender,Weight,Height_cm,Blood_Pressure,Diagnosis,Department,Visit_Date,Follow_Up_Date,Admission_Type,Treatment_Cost,Hospital,City
+P0001,Nour Bensaid,44.0,male,85.5,175.5,157/99,Hypertension,Cardiology,2024-08-27,2024-10-27,Emergency,55.92,Oran University Hospital,Oran
+P0002,Sabrina Cherif,33.0,male,69.7,157.5,155/65,Asthma,Pulmonology,2024-12-15,2025-02-14,Routine,271.75,Oran University Hospital,Constantine
+P0003,Walid Khelifi,35.0,female,89.4,177.8,134/72,Hypertension,Hematology,2023-03-22,2023-06-07,Routine,751.58,Constantine Medical Center,Setif
+P0004,Sara Rahmani,56.0,male,87.5,189.3,154/79,Hypertension,Cardiology,2024-01-25,2024-03-07,Routine,583.05,Constantine Medical Center,Oran
+P0005,Karim Rahmani,40.0,male,78.5,152.7,146/80,Asthma,Pulmonology,2024-04-18,2024-06-12,routine,890.89,Oran University Hospital,Annaba
+P0007,Yasmine Zerrouki,33.0,female,94.4,163.0,114/73,Healthy,General Medicine,2023-04-04,2023-04-17,Emergency,162.97,Oran University Hospital,Annaba
+P0008,Walid Cherif,40.0,female,74.1,188.7,155/65,Hypertension,Cardiology,2024-11-29,2025-02-12,Routine,698.68,Constantine Medical Center,Alger
+P0010,Rania Bensaid,45.0,male,96.1,184.5,153/84,Flu,General Medicine,2023-03-01,2023-04-07,Referral,853.85,Alger Central Hospital,Alger
+P0011,Sabrina Hamdi,61.0,male,59.6,184.3,127/78,Flu,General Medicine,2024-12-31,2025-02-15,Routine,895.78,Constantine Medical Center,Blida
+P0013,Bilal Bouzid,41.0,male,84.8,184.7,136/95,Flu,General Medicine,2024-04-29,2024-06-27,Emergency,112.06,Blida Health Clinic,Constantine
+P0014,Anis Mokhtari,63.0,male,82.0,189.3,106/68,Anemia,Hematology,2023-12-14,2024-03-01,Emergency,196.68,Blida Health Clinic,Oran
+P0015,Omar Benali,45.0,female,89.4,183.5,106/68,Diabetes,Endocrinology,2023-04-06,2023-05-13,Emergency,383.58,Blida Health Clinic,Oran
+P0016,Lina Cherif,81.0,male,99.2,156.9,150/94,Heart Disease,Cardiology,2024-03-09,2024-05-26,Referral,655.02,Oran University Hospital,Oran
+P0017,Sara Touati,44.0,female,48.1,171.3,132/98,Asthma,Pulmonology,2023-02-28,2023-11-05,Emergency,770.67,Alger Central Hospital,Alger
+P0018,Walid Khelifi,39.0,male,76.8,146.8,105/91,Migraine,Neurology,2023-09-25,2023-10-28,Referral,653.09,Oran University Hospital,Constantine
+P0020,Aya Mansouri,69.0,female,90.9,176.7,139/98,Diabetes,Endocrinology,2024-11-14,2025-01-30,Routine,840.63,Alger Central Hospital,Alger
+P0022,Omar Bensaid,57.0,male,63.3,150.9,116/75,Healthy,General Medicine,2024-07-18,2024-09-17,Referral,38.41,Alger Central Hospital,Unknowm
+P0023,Meriem Touati,28.0,female,62.0,185.5,150/67,Migraine,Neurology,2023-04-08,2023-11-09,Referral,119.43,Blida Health Clinic,Setif
+P0025,Rania Bouzid,56.0,female,61.8,180.8,114/79,Diabetes,Endocrinology,2024-11-06,2024-12-07,Routine,315.59,Alger Central Hospital,Alger
+P0028,Bilal Ait Ali,70.0,female,62.9,176.4,135/73,Flu,General Medicine,2024-03-06,2024-04-30,Referral,680.88,Oran University Hospital,Setif
+P0029,Sabrina Mokhtari,58.0,female,88.2,172.3,120/94,Healthy,General Medicine,2024-03-28,2024-05-01,Referral,441.67,Oran University Hospital,Annaba
+P0030,BILAL RAHMANI,45.0,female,50.1,187.8,115/84,Flu,General Medicine,2023-07-23,2023-08-17,Emergency,70.21,Blida Health Clinic,Setif
+P0032,Anis Mansouri,37.0,male,81.7,189.5,138/85,Healthy,General Medicine,2024-09-19,2024-11-29,Routine,15000.0,Blida Health Clinic,Oran
+P0033,Omar Hamdi,45.0,female,79.5,157.4,104/83,Flu,General Medicine,2023-06-10,2023-11-24,Routine,806.93,Alger Central Hospital,Alger
+P0034,Yasmine Cherif,67.0,male,83.9,147.9,126/86,Healthy,General Medicine,2024-03-01,2024-03-15,Emergency,754.62,Blida Health Clinic,Setif
+P0035,Rania Bensaid,57.0,female,91.9,187.9,126/99,Flu,General Medicine,2024-05-14,2024-06-18,Routine,409.18,Alger Central Hospital,Alger
+P0036,Walid Zerrouki,40.0,male,91.2,186.4,139/99,Diabetes,Endocrinology,2024-02-08,2024-04-30,referral,0.0,Alger Central Hospital,Alger
+P0037,Anis Mansouri,59.0,male,70.0,160.2,156/89,Heart Disease,Cardiology,2024-03-07,2024-04-15,Emergency,439.17,Alger Central Hospital,Alger
+P0038,Yacine Hamdi,49.0,male,86.5,187.7,112/66,Asthma,Pulmonology,2023-09-02,2023-09-25,Routine,612.43,Oran University Hospital,Blida
+P0039,Lina Touati,24.0,male,87.8,152.4,119/71,Migraine,Endocrinology,2023-11-16,2024-02-04,referral,819.98,Blida Health Clinic,Blida
+P0040,Reda Zerrouki,28.0,male,50.6,179.8,154/72,Diabetes,Endocrinology,2023-12-22,2024-03-06,Routine,605.52,Alger Central Hospital,Alger
+P0041,Imane Mokhtari,27.0,female,80.0,182.3,145/74,Anemia,Hematology,2023-06-30,2023-09-11,Referral,264.97,Blida Health Clinic,Blida
+P0045,Anis Ait Ali,40.0,male,62.4,250.0,160/76,Flu,General Medicine,2023-10-08,2023-10-17,Routine,660.39,Constantine Medical Center,Alger
+P0046,Yasmine Saadi,55.0,male,61.6,176.9,108/82,Diabetes,Endocrinology,2023-02-25,2023-05-13,Routine,636.75,Oran University Hospital,Annaba
+P0048,Reda Ait Ali,62.0,male,99.7,150.3,148/91,Flu,General Medicine,2024-06-19,2024-08-13,Routine,820.4,Constantine Medical Center,Setif
+P0049,Reda Touati,82.0,male,97.1,154.4,113/81,Hypertension,Cardiology,2023-06-10,2023-07-17,Emergency,510.23,Oran University Hospital,Alger
+P0050,Ines Benali,60.0,female,46.8,158.0,118/94,Hypertension,Cardiology,2024-12-04,2025-09-01,Routine,715.41,Oran University Hospital,Blida
+P0051,Amine Brahimi,44.0,male,54.1,158.8,147/83,Healthy,General Medicine,2023-05-08,2023-07-13,Referral,294.56,Blida Health Clinic,Constantine
+P0052,Yacine Touati,53.0,male,93.9,178.1,138/81,Dm,Endocrinology,2023-04-04,2023-05-10,referral,757.28,Alger Central Hospital,Alger
+P0053,Lina Benali,27.0,female,55.0,171.3,140/96,Hypertension,Cardiology,2024-04-26,2024-06-16,Routine,319.98,Alger Central Hospital,Alger
+P0054,Imane Zerrouki,42.0,female,60.9,187.5,152/100,Diabetes,Endocrinology,2024-04-10,2024-04-28,Routine,249.59,Alger Central Hospital,Alger
+P0056,Ahmed Rahmani,50.0,male,84.0,159.0,100/100,Anemia,Hematology,2023-06-04,2024-04-28,Emergency,431.46,Alger Central Hospital,Alger
+P0057,Aya Haddad,40.0,female,98.9,156.0,135/74,Anemia,Hematology,2023-07-15,2023-10-06,Referral,679.27,Oran University Hospital,Alger
+P0059,Yasmine Touati,21.0,female,47.4,178.5,145/89,Anemia,Hematology,2024-10-11,2025-02-08,Emergency,460.94,Alger Central Hospital,Alger
+P0060,Nour Mokhtari,66.0,female,50.5,186.0,100/74,Anemia,Hematology,2024-11-01,2024-11-27,Emergency,438.46,Constantine Medical Center,Constantine
+P0061,Samir Mokhtari,35.0,female,79.5,184.9,131/99,Diabetes,Endocrinology,2024-09-24,2024-10-09,Emergency,579.11,Constantine Medical Center,Oran
+P0062,Nour Hamdi,27.0,male,69.4,176.2,157/66,Diabetes,Endocrinology,2023-11-29,2023-12-13,Routine,341.86,Blida Health Clinic,Oran
+P0063,Reda Rahmani,47.0,male,78.5,162.2,143/80,Healthy,General Medicine,2024-08-20,2024-09-14,Emergency,431.2,Constantine Medical Center,Blida
+P0065,Nour Bouzid,33.0,female,99.6,158.3,153/90,Heart Disease,Cardiology,2023-01-09,2023-03-29,Referral,707.13,Alger Central Hospital,Alger
+P0066,Yasmine Touati,55.0,female,57.0,153.6,116/73,Hypertension,Cardiology,2024-10-04,2025-01-01,Emergency,298.77,Blida Health Clinic,Alger
+P0068,ANIS KHELIFI,70.0,male,86.5,155.2,143/90,Migraine,Neurology,2023-04-03,2023-05-30,Emergency,260.08,Alger Central Hospital,Alger
+P0070,Nour Mansouri,60.0,male,97.0,158.7,131/72,Hypertension,Cardiology,2023-08-29,2023-12-11,Emergency,368.12,Constantine Medical Center,Annaba
+P0071,Imane Rahmani,60.0,female,96.6,157.6,144/88,Flu,General Medicine,2023-08-29,2024-06-01,Emergency,774.24,Alger Central Hospital,Alger
+P0072,Sara Cherif,55.0,female,55.4,150.5,154/94,Hypertension,Cardiology,2024-11-09,2024-12-13,referral,586.36,Alger Central Hospital,Alger
+P0074,Nour Rahmani,34.0,male,52.2,161.1,150/80,Migraine,Neurology,2023-01-17,2023-02-15,Routine,75.59,Blida Health Clinic,Setif
+P0075,RANIA BENALI,48.0,male,69.9,155.0,139/67,Heart Disease,Cardiology,2024-04-14,2024-07-12,Emergency,82.92,Blida Health Clinic,Blida
+P0077,Bilal Touati,19.0,male,91.9,174.3,149/100,Flu,General Medicine,2024-03-16,2024-05-19,Emergency,390.02,Blida Health Clinic,Blida
+P0078,Samir Cherif,57.0,female,81.6,161.8,109/95,Hypertension,Cardiology,2023-04-04,2023-04-21,Emergency,405.73,Constantine Medical Center,Oran
+P0079,NOUR CHERIF,30.0,female,92.7,177.4,118/84,Migraine,Neurology,2023-04-17,2023-07-06,Referral,215.08,Blida Health Clinic,Oran
+P0080,Sabrina Saadi,63.0,male,86.9,170.8,151/92,Dm,Endocrinology,2024-09-15,2024-10-26,Emergency,186.96,Constantine Medical Center,Constantine
+P0083,Meriem Cherif,63.0,female,74.0,158.9,114/90,Diabetes,Endocrinology,2023-01-08,2023-02-10,Routine,852.43,Oran University Hospital,Constantine
+P0084,Nour Bensaid,60.0,female,86.1,152.9,124/99,Flu,General Medicine,2024-05-27,2024-08-13,Referral,731.39,Alger Central Hospital,Alger
+P0085,Imane Bensaid,38.0,female,76.7,170.8,145/91,Heart Disease,Cardiology,2023-04-28,2023-06-25,Emergency,870.59,Oran University Hospital,Setif
+P0086,Yacine Cherif,46.0,male,58.4,171.5,133/70,Anemia,Hematology,2023-11-14,2024-03-01,Emergency,319.77,Oran University Hospital,Alger
+P0087,Meriem Saadi,40.0,male,58.0,151.6,112/76,Asthma,Pulmonology,2024-11-02,2024-11-18,Emergency,857.62,Blida Health Clinic,Blida
+P0089,Aya Khelifi,17.0,male,78.8,167.8,129/100,Diabetes,Endocrinology,2024-05-04,2024-06-24,Referral,193.77,Blida Health Clinic,Setif
+P0090,Anis Khelifi,10.0,female,99.0,148.8,141/76,Diabetes,Endocrinology,2023-09-11,2023-11-13,Routine,485.94,Oran University Hospital,Unknowm
+P0091,Walid Cherif,48.0,male,88.4,174.1,104/86,Hypertension,Cardiology,2024-07-25,2024-09-19,Routine,249.24,Oran University Hospital,Constantine
+P0092,Meriem Ait Ali,21.0,female,52.1,176.9,105/84,Anemia,Hematology,2024-10-20,2024-12-08,emergency,613.0,Alger Central Hospital,Alger
+P0093,Ahmed Saadi,30.0,female,97.1,166.9,114/73,Asthma,Pulmonology,2023-03-21,2023-04-05,Emergency,471.69,Alger Central Hospital,Alger
+P0094,Ines Cherif,81.0,male,53.9,182.4,149/75,Healthy,General Medicine,2023-02-14,2023-04-14,Routine,618.44,Oran University Hospital,Blida
+P0095,Yasmine Haddad,47.0,female,94.7,153.7,143/93,Healthy,General Medicine,2023-10-16,2023-12-10,Referral,488.89,Oran University Hospital,Oran
+P0098,Aya Brahimi,48.0,female,83.3,151.2,145/95,Healthy,General Medicine,2024-09-22,2024-09-29,Emergency,46.53,Oran University Hospital,Oran
+P0101,Sara Rahmani,33.0,male,64.6,148.0,115/71,Migraine,Neurology,2023-05-17,2023-05-29,Routine,505.03,Oran University Hospital,Annaba
+P0102,LINA HAMDI,55.0,male,48.5,179.9,129/67,Heart Disease,Cardiology,2023-07-26,2023-08-07,Emergency,800.64,Constantine Medical Center,Constantine
+P0104,Rania Zerrouki,34.0,female,65.2,180.9,117/70,Anemia,Hematology,2023-03-22,2023-05-23,Referral,895.74,Oran University Hospital,Setif
+P0105,Nour Khelifi,38.0,female,78.1,164.2,144/93,Migraine,Neurology,2024-04-02,2024-04-14,Referral,786.93,Constantine Medical Center,Setif
+P0107,Yasmine Hamdi,35.0,male,78.3,175.6,160/88,Migraine,Neurology,2024-03-30,2024-04-15,Referral,149.79,Constantine Medical Center,Blida
+P0109,Nour Mansouri,55.0,female,99.8,181.5,154/85,Migraine,Neurology,2024-12-27,2025-01-11,Referral,501.69,Constantine Medical Center,Oran
+P0112,Imane Haddad,44.0,male,90.7,168.3,119/75,Asthma,Pulmonology,2023-11-27,2024-01-01,Routine,854.31,Constantine Medical Center,Alger
+P0113,Sabrina Ait Ali,54.0,male,72.6,152.6,160/74,Asthma,Pulmonology,2024-11-05,2025-01-30,Referral,814.74,Constantine Medical Center,Unknowm
+P0114,Yacine Bensaid,54.0,female,80.8,179.5,126/66,Healthy,General Medicine,2024-04-10,2024-12-19,Routine,0.0,Constantine Medical Center,Blida
+P0115,Aya Benali,50.0,female,67.9,165.9,121/74,Migraine,Neurology,2023-11-23,2024-01-13,Routine,143.77,Constantine Medical Center,Setif
+P0117,Lina Benali,62.0,female,72.4,149.1,125/97,Unknowm,General Medicine,2023-09-04,2023-10-08,Referral,337.02,Alger Central Hospital,Alger
+P0118,Ines Brahimi,44.0,female,60.7,145.4,106/92,Asthma,Pulmonology,2023-09-28,2023-11-20,Routine,348.37,Blida Health Clinic,Alger
+P0119,Sabrina Ait Ali,61.0,female,90.4,173.0,139/72,Asthma,Pulmonology,2023-04-10,2023-06-06,Routine,721.56,Constantine Medical Center,Setif
+P0120,Karim Touati,53.0,female,72.5,147.0,108/86,Healthy,General Medicine,2024-06-15,2024-08-19,Emergency,557.45,Oran University Hospital,Constantine
+P0121,WALID TOUATI,44.0,female,72.9,167.9,131/84,Healthy,General Medicine,2023-01-18,2023-03-13,Routine,616.21,Blida Health Clinic,Setif
+P0124,Samir Mansouri,46.0,female,95.2,160.4,122/81,Healthy,General Medicine,2023-07-16,2023-08-23,Routine,515.54,Oran University Hospital,Constantine
+P0125,Rania Saadi,24.0,female,60.8,170.8,134/89,Anemia,Hematology,2023-12-20,2024-01-14,Routine,66.6,Alger Central Hospital,Alger
+P0126,omar zerrouki,47.0,female,56.8,182.3,117/100,Heart Disease,Cardiology,2023-05-21,2023-10-06,Referral,674.58,Oran University Hospital,Oran
+P0127,Yasmine Bensaid,56.0,female,50.5,179.7,100/100,Asthma,Pulmonology,2024-02-21,2024-05-21,Routine,445.38,Oran University Hospital,Constantine
+P0128,Sara Brahimi,53.0,male,80.9,155.4,147/67,Asthma,Pulmonology,2024-03-03,2024-04-01,Emergency,897.54,Blida Health Clinic,Blida
+P0129,Sara Bensaid,38.0,female,60.7,189.5,134/98,Healthy,General Medicine,2023-05-18,2023-07-28,Routine,267.37,Alger Central Hospital,Alger
+P0130,Anis Rahmani,65.0,female,84.5,145.6,121/83,Flu,General Medicine,2023-06-29,2023-09-22,Referral,810.43,Blida Health Clinic,Setif
+P0131,Walid Rahmani,82.0,female,62.8,156.2,116/89,Flu,General Medicine,2024-04-02,2024-05-13,Routine,292.69,Alger Central Hospital,Alger
+P0132,Yasmine Bensaid,70.0,male,70.6,152.2,143/97,Heart Disease,Cardiology,2024-07-12,2024-12-29,Referral,827.03,Constantine Medical Center,Constantine
+P0133,Amine Benali,60.0,female,67.9,169.7,130/99,Flu,General Medicine,2023-09-11,2023-12-03,Emergency,487.19,Constantine Medical Center,Alger
+P0134,Sabrina Brahimi,66.0,male,76.5,151.7,120/98,Healthy,General Medicine,2023-04-30,2023-06-02,Referral,537.34,Alger Central Hospital,Alger
+P0135,Anis Mansouri,27.0,male,75.7,175.3,119/66,Anemia,Hematology,2023-09-18,2023-09-25,Referral,219.57,Alger Central Hospital,Alger
+P0137,Walid Benali,68.0,female,49.4,188.4,155/99,Asthma,Pulmonology,2024-10-31,2024-12-21,Emergency,185.27,Blida Health Clinic,Setif
+P0138,Ahmed Hamdi,19.0,male,98.8,165.8,146/99,Anemia,Hematology,2024-06-28,2024-08-22,Emergency,245.34,Constantine Medical Center,Oran
+P0139,Nour Bensaid,51.0,male,58.2,148.0,138/67,Healthy,General Medicine,2024-04-09,2024-09-17,Emergency,674.27,Blida Health Clinic,Blida
+P0140,Sara Mansouri,29.0,female,57.9,186.2,136/85,Migraine,Neurology,2023-08-31,2023-10-15,emergency,887.56,Oran University Hospital,Blida
+P0141,Sara Haddad,76.0,male,79.4,164.2,131/68,Migraine,Neurology,2024-10-20,2024-12-14,referral,307.3,Blida Health Clinic,Blida
+P0142,Walid Mansouri,34.0,female,58.3,155.1,154/74,Healthy,General Medicine,2023-01-03,2023-05-18,Routine,871.97,Oran University Hospital,Blida
+P0143,Karim Saadi,23.0,female,50.1,177.6,112/68,Heart Disease,Cardiology,2024-01-22,2024-04-15,Referral,64.41,Alger Central Hospital,Alger
+P0144,Rania Bouzid,16.0,female,61.7,185.9,113/77,Hypertension,Cardiology,2024-05-05,2024-06-12,Referral,555.83,Oran University Hospital,Blida
+P0145,Aya Cherif,22.0,female,59.4,168.1,131/94,Hypertension,Cardiology,2024-04-25,2024-11-06,Emergency,352.51,Blida Health Clinic,Unknowm
+P0146,Ahmed Ait Ali,49.0,female,61.2,153.8,114/89,Flu,General Medicine,2024-05-26,2024-08-11,Referral,850.81,Constantine Medical Center,Constantine
+P0147,Anis Mansouri,43.0,male,84.6,167.0,158/99,Diabetes,Endocrinology,2024-06-20,2024-07-01,Emergency,852.31,Alger Central Hospital,Alger
+P0149,Ahmed Haddad,42.0,female,74.5,157.9,132/92,Asthma,Pulmonology,2023-04-20,2023-05-09,Referral,159.54,Oran University Hospital,Setif
+P0150,Omar Hamdi,44.0,female,49.3,188.2,129/80,Flu,General Medicine,2023-11-04,2023-11-21,Referral,892.76,Alger Central Hospital,Alger
+P0151,Walid Cherif,39.0,male,83.7,148.7,154/92,Migraine,Neurology,2024-08-02,2024-08-21,Referral,829.66,Oran University Hospital,Annaba
+P0152,Sara Brahimi,43.0,male,82.6,157.6,134/67,Asthma,Pulmonology,2023-11-19,2023-11-28,Emergency,540.72,Blida Health Clinic,Alger
+P0153,Reda Bouzid,16.0,female,66.1,178.3,150/70,Migraine,Neurology,2023-02-24,2023-03-15,Routine,231.97,Alger Central Hospital,Alger
+P0154,Samir Bensaid,32.0,female,88.1,165.3,114/87,Anemia,Hematology,2024-03-18,2024-04-17,Referral,539.71,Blida Health Clinic,Alger
+P0155,Yacine Khelifi,43.0,male,85.7,159.3,106/70,Diabetes,Endocrinology,2023-12-11,2024-01-14,Routine,692.37,Alger Central Hospital,Alger
+P0156,Lina Cherif,60.0,female,75.6,168.1,106/66,Hypertension,Cardiology,2023-12-29,2024-03-15,Emergency,549.32,Constantine Medical Center,Blida
+P0159,Samir Mokhtari,23.0,female,69.2,164.4,152/73,Heart Disease,Cardiology,2023-11-25,2024-02-17,Referral,204.74,Constantine Medical Center,Oran
+P0162,Yacine Benali,72.0,female,77.0,169.0,159/91,Diabetes,Endocrinology,2024-01-04,2024-03-19,Referral,585.22,Alger Central Hospital,Alger
+P0163,Meriem Mansouri,42.0,female,98.2,159.9,150/92,Hypertension,Cardiology,2023-01-11,2024-03-19,Routine,223.14,Oran University Hospital,Blida
+P0164,anis hamdi,41.0,male,64.0,146.1,106/83,Anemia,Hematology,2023-03-29,2023-04-19,Referral,153.26,Constantine Medical Center,Constantine
+P0165,Bilal Benali,40.0,female,62.5,158.5,151/72,Diabetes,Endocrinology,2023-12-18,2024-03-16,Emergency,619.11,Oran University Hospital,Annaba
+P0168,Bilal Rahmani,61.0,female,77.8,172.5,137/72,Migraine,Neurology,2023-12-27,2024-01-03,Referral,180.1,Constantine Medical Center,Setif
+P0170,aya mansouri,52.0,male,62.3,165.3,103/87,Diabetes,Endocrinology,2024-05-11,2024-06-04,Emergency,739.24,Blida Health Clinic,Blida
+P0171,Anis Benali,55.0,male,61.1,157.4,134/83,Asthma,Pulmonology,2024-04-13,2024-07-01,Referral,702.12,Blida Health Clinic,Setif
+P0172,Omar Hamdi,62.0,female,74.8,179.1,148/93,Flu,General Medicine,2024-03-11,2024-03-31,Referral,752.16,Oran University Hospital,Constantine
+P0174,Ines Haddad,39.0,male,62.8,176.7,118/82,Hypertension,Cardiology,2023-05-19,2023-07-17,Emergency,893.46,Oran University Hospital,Annaba
+P0175,Amine Zerrouki,39.0,female,71.9,171.0,117/91,Anemia,Hematology,2024-04-07,2024-04-23,Referral,721.3,Alger Central Hospital,Alger
+P0177,Rania Ait Ali,39.0,male,76.1,166.8,121/68,Diabetes,Endocrinology,2023-04-12,2023-07-08,Routine,44.16,Oran University Hospital,Blida
+P0178,Imane Bouzid,56.0,male,93.5,158.6,155/82,Hypertension,Cardiology,2024-11-01,2024-12-24,Routine,101.71,Oran University Hospital,Alger
+P0179,Yasmine Cherif,31.0,male,56.7,148.5,137/79,Healthy,General Medicine,2023-01-10,2023-01-18,Referral,328.91,Alger Central Hospital,Alger
+P0068,Anis Khelifi,70.0,male,86.5,155.2,143/90,Migraine,Neurology,2023-04-03,2023-05-30,Emergency,260.08,Alger Central Hospital,Alger
+P0170,Aya Mansouri,52.0,male,62.3,165.3,103/87,Diabetes,Endocrinology,2024-05-11,2024-06-04,Emergency,739.24,Blida Health Clinic,Blida
+P0051,Amine Brahimi,44.0,male,54.1,158.8,147/83,Healthy,General Medicine,2023-05-08,2023-07-13,Referral,276.74,Blida Health Clinic,Constantine
+P0033,Omar Hamdi,45.0,female,79.5,157.4,104/83,Flu,General Medicine,2023-06-10,2023-11-24,Routine,787.08,Alger Central Hospital,Alger
+P0071,Imane Rahmani,60.0,female,96.6,157.6,144/88,Flu,General Medicine,2023-06-10,2024-06-01,Emergency,787.2,Alger Central Hospital,Alger
+P0094,Ines Cherif,81.0,male,53.9,182.4,149/75,Healthy,General Medicine,2023-02-14,2023-04-14,Routine,623.44,Oran University Hospital,Blida
+P0091,Walid Cherif,48.0,male,88.4,174.1,104/86,Hypertension,Cardiology,2024-07-25,2024-09-19,Routine,248.45,Oran University Hospital,Constantine
+P0083,Meriem Cherif,63.0,female,74.0,158.9,114/90,Diabetes,Endocrinology,2023-01-08,2023-02-10,Routine,836.31,Oran University Hospital,Constantine
+P0040,Reda Zerrouki,28.0,male,50.6,179.8,154/72,Diabetes,Endocrinology,2023-12-22,2024-03-06,Routine,593.8,Alger Central Hospital,Alger
